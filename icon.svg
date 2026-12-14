@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+ <radialGradient id="bg" cx="30%" cy="20%" r="90%"><stop stop-color="#293b67"/><stop offset="1" stop-color="#0b1020"/></radialGradient>
+ <linearGradient id="planet" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#b7f4df"/><stop offset=".55" stop-color="#77bde8"/><stop offset="1" stop-color="#8f82df"/></linearGradient>
+ <clipPath id="clip"><circle cx="256" cy="256" r="143"/></clipPath>
+</defs>
+<rect width="512" height="512" rx="112" fill="url(#bg)"/>
+<g fill="#eaf4ff"><circle cx="105" cy="116" r="4"/><circle cx="391" cy="100" r="5"/><circle cx="420" cy="345" r="3"/><circle cx="93" cy="370" r="3"/><circle cx="344" cy="422" r="4"/></g>
+<ellipse cx="256" cy="271" rx="208" ry="76" fill="none" stroke="#a69bff" stroke-width="12" opacity=".8" transform="rotate(-22 256 271)"/>
+<circle cx="256" cy="256" r="143" fill="url(#planet)"/>
+<g clip-path="url(#clip)">
+ <path d="M92 235c55-59 70-18 105-43s46-78 93-47 60 15 107-19l44 137-64 132-162 53-124-80z" fill="#6cc9a5" opacity=".9"/>
+ <path d="M105 318c52-25 79-6 114-27 30-18 37-1 67 6s62-10 115 24l-8 128-276 9z" fill="#3f7b83" opacity=".65"/>
+ <path d="M120 159c56 19 90 14 120-7 25-18 58-20 92-4" fill="none" stroke="#fff" stroke-width="9" opacity=".34" stroke-linecap="round"/>
+</g>
+<ellipse cx="256" cy="271" rx="208" ry="76" fill="none" stroke="#d8e9ff" stroke-width="4" opacity=".8" transform="rotate(-22 256 271)"/>
+</svg>
